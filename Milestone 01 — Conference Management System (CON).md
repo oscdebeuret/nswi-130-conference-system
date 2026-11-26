@@ -180,8 +180,6 @@ We chose a classic three-tier architecture because it keeps presentation, busine
 The user interface can change without touching the business rules, all the rules and security checks are enforced in one place (the backend), and the browser never accesses the database directly. It is also simple to develop and deploy for a small team, and each container can be deployed and scaled on its own. 
 ![[CON-C4-L2.pdf]]
 ### L3 – Components
-
-#### User interface
 #### User interface
 The user interface is split into six components, one for each main interaction of the users with the system:
 - **Sign in & profile**: lets users log in and shows their tickets and reservations.
@@ -196,7 +194,6 @@ The components do not depend on each other; each one only communicates with the 
 
 This way a change or an error in one screen does not affect the others, and each component can be developed and tested separately. The drawback is that some data is requested from the backend more than once (for example, the conference details are loaded both in the catalog and in the schedule viewer).
 ![[CON-C4-L3-UI.pdf]]
-#### Backend
 #### Backend
 The backend is split into six components:
 - **Account component**: registers and authenticates users and stores their tickets and seat reservations.
