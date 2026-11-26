@@ -1,0 +1,709 @@
+<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg width="3444.86px" height="2539.06px"
+        style="transform-origin: 0px 0px 0px;" version="1.1"
+        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style xmlns="http://www.w3.org/2000/svg" type="text/css"><![CDATA[
+        * {
+            text-rendering: geometricprecision !important;
+        }
+        ]]><![CDATA[@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans'), local('NotoSans'), url("https://mirostatic.com/app/static/a73798e3d459e1bc.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Noto Sans Italic'), local('NotoSans-Italic'), url("https://mirostatic.com/app/static/a8edd710f88715d4.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Noto Sans Medium'), local('NotoSans-Medium'), url("https://mirostatic.com/app/static/006d7e33e60b9e12.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 500;
+  src: local('Noto Sans Medium Italic'), local('NotoSans-MediumItalic'), url("https://mirostatic.com/app/static/31387059566a3171.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Noto Sans SemiBold'), local('NotoSans-SemiBold'), url("https://mirostatic.com/app/static/526dd53b40975c37.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 600;
+  src: local('Noto Sans SemiBold Italic'), local('NotoSans-SemiBoldItalic'), url("https://mirostatic.com/app/static/e73d4fdd87d7e319.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Bold'), local('NotoSans-Bold'), url("https://mirostatic.com/app/static/9f11d6779c14d2bc.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Noto Sans Bold Italic'), local('NotoSans-BoldItalic'), url("https://mirostatic.com/app/static/888e13e017cedc15.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/800985e1502d12bf.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/d8a7ca42a20caea5.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/3cc74c1d3919bd5c.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/f0481285dc248cf0.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/2f5e8dcf6e47bf00.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/0e625f45b71a26f1.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/645c27eb7d93eca8.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Arial';
+  font-style: normal;
+  font-weight: 400;
+  src: url("https://mirostatic.com/app/static/c82745469cf22727.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Arial';
+  font-style: italic;
+  font-weight: 400;
+  src: url("https://mirostatic.com/app/static/85b5679bd9ca4dc6.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Arial';
+  font-style: normal;
+  font-weight: 700;
+  src: url("https://mirostatic.com/app/static/b157b39f41cffc87.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Arial';
+  font-style: italic;
+  font-weight: 700;
+  src: url("https://mirostatic.com/app/static/c9083158d2c04912.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans Hebrew';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans Hebrew Regular'), local('Noto Sans Hebrew-Regular'), url("https://mirostatic.com/app/static/7ebe1dcf0343326c.woff2") format('woff2'), url("https://mirostatic.com/app/static/6c11f037d6968262.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans Hebrew';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Hebrew Bold'), local('Noto Sans Hebrew-Bold'), url("https://mirostatic.com/app/static/d2883e2f177d0dad.woff2") format('woff2'), url("https://mirostatic.com/app/static/8546991909eadbc9.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans Japanese Regular'), local('Noto Sans Japanese-Regular'), url("https://mirostatic.com/app/static/9320b3c07ab79383.woff2") format('woff2'), url("https://mirostatic.com/app/static/a43be2cbcfc0b250.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Japanese Bold'), local('Noto Sans Japanese-Bold'), url("https://mirostatic.com/app/static/7ab032c73212439f.woff2") format('woff2'), url("https://mirostatic.com/app/static/29f177f4466bd7a1.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''), url("https://mirostatic.com/app/static/7a5b625774730d22.woff2") format('woff2'), url("https://mirostatic.com/app/static/2d84dc606f1fb88e.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  src: local(''), url("https://mirostatic.com/app/static/fa5a3d9073cdd58f.woff2") format('woff2'), url("https://mirostatic.com/app/static/7ded243557c83342.woff") format('woff');
+}
+]]></style><path id="LineHeadArrow2" d="M-12.727272727272727,-7.545454545454545 L0,0 L-12.727272727272727,7.545454545454545 Z"></path></defs><rect id="svg-board-background-color" width="100%" height="100%" fill="#f2f2f2"></rect><g data-widget-id="3458764690921407514"><image href="data:image/svg+xml;utf8,%3Csvg%0A%09width%3D%223444.855406548426%22%0A%09height%3D%222539.061192749657%22%0A%09shape-border-width%3D%22shape-background%22%0A%09style%3D%22width%3A3444.855406548426px%3B%20height%3A%202539.061192749657px%3B%22%0A%09class%3D%22shape-background%22%0A%09preserveAspectRatio%3D%22none%22%0A%09version%3D%221.1%22%0A%09xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%3E%0A%09%3CclipPath%20id%3D%22834464484848%22%3E%0A%09%09%3Crect%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%223444.855406548426%22%0A%09%09%09height%3D%222539.061192749657%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2FclipPath%3E%0A%09%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%0A%09%09%3Crect%0A%09%09%09class%3D%22shape-element%20shape-element-rect%22%0A%09%09%09stroke%3D%22%23000000%22%0A%09%09%09stroke-width%3D%220%22%0A%09%09%09stroke-dasharray%3D%22%22%0A%09%09%09stroke-opacity%3D%22%22%0A%09%09%09fill%3D%22%23ffffff%22%0A%09%09%09fill-opacity%3D%22%22%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%223444.855406548426%22%0A%09%09%09height%3D%222539.061192749657%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%09clip-path%3D%22url(%23834464484848)%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" width="3444.86px" height="2539.06px" data-frame="true" preserveAspectRatio="none" data-frame-id="3458764690921407514" transform="translate(0, 0) scale(1) rotate(0, 1722.43, 1269.53)" /></g><g data-widget-id="3458764690921407516"><image href="data:image/svg+xml;utf8,%3Csvg%0A%09width%3D%223198.855866529815%22%0A%09height%3D%221193.3612749289214%22%0A%09shape-border-width%3D%22shape-background%22%0A%09style%3D%22width%3A3198.855866529815px%3B%20height%3A%201193.3612749289214px%3B%22%0A%09class%3D%22shape-background%22%0A%09preserveAspectRatio%3D%22none%22%0A%09version%3D%221.1%22%0A%09xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%3E%0A%09%3CclipPath%20id%3D%22901596200365%22%3E%0A%09%09%3Crect%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%223198.855866529815%22%0A%09%09%09height%3D%221193.3612749289214%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2FclipPath%3E%0A%09%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%0A%09%09%3Crect%0A%09%09%09class%3D%22shape-element%20shape-element-rect%22%0A%09%09%09stroke%3D%22%23000000%22%0A%09%09%09stroke-width%3D%220%22%0A%09%09%09stroke-dasharray%3D%22%22%0A%09%09%09stroke-opacity%3D%22%22%0A%09%09%09fill%3D%22%23edf4ff%22%0A%09%09%09fill-opacity%3D%22%22%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%223198.855866529815%22%0A%09%09%09height%3D%221193.3612749289214%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%09clip-path%3D%22url(%23901596200365)%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" width="3198.86px" height="1193.36px" data-frame="true" preserveAspectRatio="none" data-frame-id="3458764690921407516" transform="translate(113.09, 548.44) scale(1) rotate(0, 1599.43, 596.68)" /></g><g data-widget-id="3458764690921407517"><g width="434.57px" height="300.36px"  transform="translate(198.86, 1110.52) scale(1) rotate(0, 217.285, 150.18)"><svg
+	width="434.57142857142856"
+	height="300.36253555490816"
+	shape-border-width="shape-background"
+	style="width:434.57142857142856px; height: 300.36253555490816px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="324307313127">
+		<rect
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#324307313127)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.57px" height="300.36px"  transform="translate(198.86, 1110.52) rotate(0, 217.285, 150.18)"><g transform="translate(15.018126777745408, 15.018126777745408)"><text xml:space="preserve" x="52.57592042804333" y="57.16314099970867" width="299.3833341598511" textLength="299.3833341598511" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">SIGN IN &amp; PROFILE</text><text xml:space="preserve" x="112.3009203326759" y="101.16314099970867" width="179.93333435058594" textLength="179.93333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[component]</text><text xml:space="preserve" x="47.5509203326759" y="145.16314099970867" width="317.7500009536743" textLength="317.7500009536743" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Lets users log in and </text><text xml:space="preserve" x="29.909254397159543" y="189.16314099970867" width="353.03333282470703" textLength="353.03333282470703" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >shows their tickets and </text><text xml:space="preserve" x="105.11758598208996" y="233.16314099970867" width="194.3000030517578" textLength="194.3000030517578" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >reservations.</text></g></g></g><g data-widget-id="3458764690921407519"><g width="169px" height="20px"  transform="translate(136.35, 548.44) scale(2.5714285714285716) rotate(0, 84.5, 10)"><svg
+	width="169"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:169px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="271906757588">
+		<rect
+			x="0"
+			y="0"
+			width="169"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="169"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#271906757588)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.5714285714286px" height="51.42857142857143px"  transform="translate(136.35, 548.44) rotate(0, 217.2857142857143, 25.714285714285715)"><g transform="translate(0, 0)"><text xml:space="preserve" x="0" y="36" width="432.1285657882691" textLength="432.1285657882691" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="36" 
+				fill="#1a1a1a" direction="ltr" >User interface [container]</text></g></g></g><g data-widget-id="3458764690921594975"><g width="560.37px" height="393.58px"  transform="translate(654.43, 84.58) scale(1) rotate(0, 280.185, 196.79)"><svg
+	width="560.3711014913766"
+	height="393.5781782487772"
+	shape-border-width="shape-background"
+	style="width:560.3711014913766px; height: 393.5781782487772px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1741253146032">
+		<rect
+			x="0"
+			y="0"
+			width="560.3711014913766"
+			height="393.5781782487772"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#305bab"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="560.3711014913766"
+			height="393.5781782487772"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#1741253146032)"
+		></rect>
+	</g>
+</svg>
+</g><g width="560.37px" height="393.58px"  transform="translate(654.43, 84.58) rotate(0, 280.185, 196.79)"><g transform="translate(19.67890891243886, 19.67890891243886)"><text xml:space="preserve" x="180.01497313207756" y="55.11018021194974" width="160.98333740234375" textLength="160.98333740234375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">ATTENDEE</text><text xml:space="preserve" x="202.42330977148185" y="99.11018021194974" width="116.16666412353516" textLength="116.16666412353516" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[person]</text><text xml:space="preserve" x="5.214974371854169" y="143.11018021194974" width="518.9000015258789" textLength="518.9000015258789" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Purchases tickets for conferences, </text><text xml:space="preserve" x="78.76497551626335" y="187.11018021194974" width="371.79999923706055" textLength="371.79999923706055" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >reserves seats at limited </text><text xml:space="preserve" x="13.42330834097038" y="231.11018021194974" width="502.4833335876465" textLength="502.4833335876465" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >workshops at those conferences, </text><text xml:space="preserve" x="58.473307578030926" y="275.11018021194974" width="412.3833351135254" textLength="412.3833351135254" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >and views the conferences&#39; </text><text xml:space="preserve" x="181.3983120603002" y="319.11018021194974" width="158.21665954589844" textLength="158.21665954589844" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >schedules.</text></g></g></g><g data-widget-id="3458764690921594976"><g width="546.16px" height="321.62px"  transform="translate(1960.28, 156.54) scale(1) rotate(0, 273.08, 160.81)"><svg
+	width="546.1577548647596"
+	height="321.6157766200164"
+	shape-border-width="shape-background"
+	style="width:546.1577548647596px; height: 321.6157766200164px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="412880717609">
+		<rect
+			x="0"
+			y="0"
+			width="546.1577548647596"
+			height="321.6157766200164"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#305bab"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="546.1577548647596"
+			height="321.6157766200164"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#412880717609)"
+		></rect>
+	</g>
+</svg>
+</g><g width="546.16px" height="321.62px"  transform="translate(1960.28, 156.54) rotate(0, 273.08, 160.81)"><g transform="translate(16.08078883100082, 16.08078883100082)"><text xml:space="preserve" x="163.06475425079304" y="66.72709947900736" width="187.86666870117188" textLength="187.86666870117188" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">ORGANIZER</text><text xml:space="preserve" x="198.9147565396114" y="110.72709947900736" width="116.16666412353516" textLength="116.16666412353516" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[person]</text><text xml:space="preserve" x="66.51475930526692" y="154.72709947900736" width="389.2833251953125" textLength="389.2833251953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Books venues for created </text><text xml:space="preserve" x="52.27308488204915" y="198.72709947900736" width="417.76667404174805" textLength="417.76667404174805" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >conferences and sets those </text><text xml:space="preserve" x="78.7647583515926" y="242.72709947900736" width="356.46666049957275" textLength="356.46666049957275" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >conferences&#39; schedules.</text></g></g></g><g data-widget-id="3458764690921594977"><g width="531.1px" height="393.58px"  transform="translate(2766.61, 84.58) scale(1) rotate(0, 265.55, 196.79)"><svg
+	width="531.1010062162802"
+	height="393.5781782487779"
+	shape-border-width="shape-background"
+	style="width:531.1010062162802px; height: 393.5781782487779px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="893055618752">
+		<rect
+			x="0"
+			y="0"
+			width="531.1010062162802"
+			height="393.5781782487779"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#305bab"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="531.1010062162802"
+			height="393.5781782487779"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#893055618752)"
+		></rect>
+	</g>
+</svg>
+</g><g width="531.1px" height="393.58px"  transform="translate(2766.61, 84.58) rotate(0, 265.55, 196.79)"><g transform="translate(19.678908912438896, 19.678908912438896)"><text xml:space="preserve" x="176.8632628968731" y="55.11018021195005" width="138.01666259765625" textLength="138.01666259765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">SPEAKER</text><text xml:space="preserve" x="187.78826213393364" y="99.11018021195005" width="116.16666412353516" textLength="116.16666412353516" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[person]</text><text xml:space="preserve" x="47.18825889144097" y="143.11018021195005" width="405.6833372116089" textLength="405.6833372116089" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Views the schedules of the </text><text xml:space="preserve" x="54.48825812850151" y="187.11018021195005" width="391.0833387374878" textLength="391.0833387374878" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >conferences they&#39;ve been </text><text xml:space="preserve" x="9.863260512687305" y="231.11018021195005" width="480.3333339691162" textLength="480.3333339691162" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >booked for and which events at </text><text xml:space="preserve" x="42.513255362845996" y="275.11018021195" width="415.0333442687988" textLength="415.0333442687988" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >those conferences they will </text><text xml:space="preserve" x="178.6215956262127" y="319.11018021195" width="134.49999713897705" textLength="134.49999713897705" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >speak at.</text></g></g></g><g data-widget-id="3458764690921595095"><g width="1216.69px" height="253.7px"  transform="translate(1114.08, 2118.86) scale(1) rotate(0, 608.345, 126.85)"><svg
+	width="1216.6875617071166"
+	height="253.70376440505729"
+	shape-border-width="shape-background"
+	style="width:1216.6875617071166px; height: 253.70376440505729px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="693023755533">
+		<rect
+			x="0"
+			y="0"
+			width="1216.6875617071166"
+			height="253.70376440505729"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="1216.6875617071166"
+			height="253.70376440505729"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#693023755533)"
+		></rect>
+	</g>
+</svg>
+</g><g width="1216.69px" height="253.7px"  transform="translate(1114.08, 2118.86) rotate(0, 608.345, 126.85)"><g transform="translate(12.685188220252865, 12.685188220252865)"><text xml:space="preserve" x="519.5669254580125" y="58.166693982275774" width="152.18333435058594" textLength="152.18333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">BACKEND</text><text xml:space="preserve" x="518.7085956850633" y="102.16669398227577" width="153.89999389648438" textLength="153.89999389648438" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[container]</text><text xml:space="preserve" x="28.208583287297188" y="146.16669398227577" width="1143.216685295105" textLength="1143.216685295105" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Processes requests from the user interface, queries data bases, and returns </text><text xml:space="preserve" x="439.40025704294294" y="190.16669398227577" width="312.5166711807251" textLength="312.5166711807251" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >data to be displayed.</text></g></g></g><g data-widget-id="3458764690921595907"><g width="434.57px" height="300.36px"  transform="translate(717.33, 1110.52) scale(1) rotate(0, 217.285, 150.18)"><svg
+	width="434.57142857142856"
+	height="300.36253555490816"
+	shape-border-width="shape-background"
+	style="width:434.57142857142856px; height: 300.36253555490816px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="112965474618">
+		<rect
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#112965474618)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.57px" height="300.36px"  transform="translate(717.33, 1110.52) rotate(0, 217.285, 150.18)"><g transform="translate(15.018126777745408, 15.018126777745408)"><text xml:space="preserve" x="20.75092443347546" y="79.16314099970867" width="371.3499927520752" textLength="371.3499927520752" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">CONFERENCE CATALOG </text><text xml:space="preserve" x="112.3009203326759" y="123.16314099970867" width="179.93333435058594" textLength="179.93333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[component]</text><text xml:space="preserve" x="0.6759208095130589" y="167.16314099970867" width="411.5" textLength="411.5" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Lists conferences and their </text><text xml:space="preserve" x="104.75925191760632" y="211.16314099970867" width="195.0166711807251" textLength="195.0166711807251" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >tickets types.</text></g></g></g><g data-widget-id="3458764690921680364"><g width="434.57px" height="300.36px"  transform="translate(1235.9, 1110.52) scale(1) rotate(0, 217.285, 150.18)"><svg
+	width="434.57142857142856"
+	height="300.36253555490816"
+	shape-border-width="shape-background"
+	style="width:434.57142857142856px; height: 300.36253555490816px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1629203806936">
+		<rect
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#1629203806936)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.57px" height="300.36px"  transform="translate(1235.9, 1110.52) rotate(0, 217.285, 150.18)"><g transform="translate(15.018126777745408, 15.018126777745408)"><text xml:space="preserve" x="84.11758931995007" y="79.16314099970867" width="244.61666297912598" textLength="244.61666297912598" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">TICKET BASKET </text><text xml:space="preserve" x="112.3009203326759" y="123.16314099970867" width="179.93333435058594" textLength="179.93333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[component]</text><text xml:space="preserve" x="11.167585695987668" y="167.16314099970867" width="390.5166702270508" textLength="390.5166702270508" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Holds the selected tickets </text><text xml:space="preserve" x="20.36758455157849" y="211.16314099970867" width="363.80000591278076" textLength="363.80000591278076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >and starts the purchase.</text></g></g></g><g data-widget-id="3458764690921680812"><g width="434.57px" height="300.36px"  transform="translate(1754.47, 1110.52) scale(1) rotate(0, 217.285, 150.18)"><svg
+	width="434.57142857142856"
+	height="300.36253555490816"
+	shape-border-width="shape-background"
+	style="width:434.57142857142856px; height: 300.36253555490816px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1533695275966">
+		<rect
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#1533695275966)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.57px" height="300.36px"  transform="translate(1754.47, 1110.52) rotate(0, 217.285, 150.18)"><g transform="translate(15.018126777745408, 15.018126777745408)"><text xml:space="preserve" x="67.0259221446571" y="79.16314099970867" width="278.7999973297119" textLength="278.7999973297119" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">VENUE BOOKING </text><text xml:space="preserve" x="112.3009203326759" y="123.16314099970867" width="179.93333435058594" textLength="179.93333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[component]</text><text xml:space="preserve" x="25.74258645892712" y="167.16314099970867" width="361.3666687011719" textLength="361.3666687011719" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >List venues and collects </text><text xml:space="preserve" x="53.82591899753186" y="211.16314099970867" width="296.883337020874" textLength="296.883337020874" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >the booking details.</text></g></g></g><g data-widget-id="3458764690921768102"><g width="434.57px" height="300.36px"  transform="translate(2273.04, 1110.52) scale(1) rotate(0, 217.285, 150.18)"><svg
+	width="434.57142857142856"
+	height="300.36253555490816"
+	shape-border-width="shape-background"
+	style="width:434.57142857142856px; height: 300.36253555490816px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1490285476964">
+		<rect
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#1490285476964)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.57px" height="300.36px"  transform="translate(2273.04, 1110.52) rotate(0, 217.285, 150.18)"><g transform="translate(15.018126777745408, 15.018126777745408)"><text xml:space="preserve" x="56.70091756702038" y="79.16314099970867" width="299.45000648498535" textLength="299.45000648498535" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">SCHEDULE EDITOR </text><text xml:space="preserve" x="112.3009203326759" y="123.16314099970867" width="179.93333435058594" textLength="179.93333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[component]</text><text xml:space="preserve" x="41.975920523410764" y="167.16314099970867" width="328.9000005722046" textLength="328.9000005722046" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Timetable grid where </text><text xml:space="preserve" x="21.04258808017346" y="211.16314099970867" width="362.4499988555908" textLength="362.4499988555908" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >organizers place events.</text></g></g></g><g data-widget-id="3458764690921768434"><g width="434.57px" height="300.36px"  transform="translate(2791.61, 1110.52) scale(1) rotate(0, 217.285, 150.18)"><svg
+	width="434.57142857142856"
+	height="300.36253555490816"
+	shape-border-width="shape-background"
+	style="width:434.57142857142856px; height: 300.36253555490816px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="650321985520">
+		<rect
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="#1a1a1a"
+			stroke-width="4"
+			stroke-dasharray=""
+			stroke-opacity="1"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="434.57142857142856"
+			height="300.36253555490816"
+			rx="67.21647439057942"
+			ry="67.21647439057942"
+			clip-path="url(#650321985520)"
+		></rect>
+	</g>
+</svg>
+</g><g width="434.57px" height="300.36px"  transform="translate(2791.61, 1110.52) rotate(0, 217.285, 150.18)"><g transform="translate(15.018126777745408, 15.018126777745408)"><text xml:space="preserve" x="55.38425191760632" y="57.16314099970867" width="302.0833377838135" textLength="302.0833377838135" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">SCHEDULE VIEWER </text><text xml:space="preserve" x="112.3009203326759" y="101.16314099970867" width="179.93333435058594" textLength="179.93333435058594" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" font-style="italic">[component]</text><text xml:space="preserve" x="20.967583025699582" y="145.16314099970867" width="370.91667556762695" textLength="370.91667556762695" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >Shows the schedule and </text><text xml:space="preserve" x="36.592587317234006" y="189.16314099970867" width="339.6666669845581" textLength="339.6666669845581" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >lets attendees reserve </text><text xml:space="preserve" x="158.86758598208996" y="233.16314099970867" width="86.80000305175781" textLength="86.80000305175781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="32" 
+				fill="#1a1a1a" direction="ltr" >seats.</text></g></g></g><g data-widget-id="3458764690921881055"><g width="518.47px" height="632.36px"  transform="translate(416.14, 478.15) scale(1) rotate(0, 259.235, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 518.4716993021048 0 L 518.4716993021048 182.00943177274075 Q 518.4716993021048 190.00943177274075 510.47169930210475 190.00943177274075 L 8 190.00943177274075 Q 0 190.00943177274075 0 198.00943177274075 L 0 622.1828816391288" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(1.8189894035458565e-12, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764690921881104"><g width="0px" height="632.36px"  transform="translate(934.61, 478.15) scale(1) rotate(0, 0, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 C 0 248.8731526556512 0 373.3097289834777 0 622.1828816391289" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(0, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764690921881123"><g width="518.57px" height="632.36px"  transform="translate(934.61, 478.15) scale(1) rotate(0, 259.285, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 L 0 249.78531123482026 Q 0 257.78531123482026 8 257.78531123482026 L 510.57142857142935 257.78531123482026 Q 518.5714285714294 257.78531123482026 518.5714285714294 265.78531123482026 L 518.5714285714294 622.1828816391288" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(518.5714285714294, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764690921881309"><g width="261.6px" height="632.36px"  transform="translate(1971.76, 478.15) scale(1) rotate(0, 130.8, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 261.60245963774105 0 L 261.60245963774105 308.18234991047393 Q 261.60245963774105 316.18234991047393 253.60245963774105 316.18234991047393 L 8 316.18234991047393 Q 0 316.18234991047393 0 324.18234991047393 L 0 622.1828816391297" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(0, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764690921881356"><g width="256.97px" height="632.36px"  transform="translate(2233.36, 478.15) scale(1) rotate(0, 128.485, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 L 0 308.18234991047393 Q 0 316.18234991047393 8 316.18234991047393 L 248.9689689336883 316.18234991047393 Q 256.9689689336883 316.18234991047393 256.9689689336883 324.18234991047393 L 256.9689689336883 622.1828816391297" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(256.9689689336883, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764690921881398"><g width="23.26px" height="632.36px"  transform="translate(3008.9, 478.15) scale(1) rotate(0, 11.63, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 23.26142531118967 0 L 23.26142531118967 560.2056505454293 Q 23.26142531118967 568.2056505454293 15.261425311189669 568.2056505454293 L 8 568.2056505454293 Q 0 568.2056505454293 0 576.2056505454293 L 0 622.1828816391288" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(0, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764690921881605"><g width="1794.1px" height="829.15px"  transform="translate(1214.8, 281.37) scale(1) rotate(0, 897.05, 414.575)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 L 22.00000000000182 0 Q 30.00000000000182 0 30.00000000000182 8 L 30.00000000000182 391.98885462163344 Q 30.00000000000182 399.98885462163344 38.00000000000182 399.98885462163344 L 1637.2622182035066 399.98885462163344 Q 1645.2622182035066 399.98885462163344 1645.2622182035066 407.98885462163344 L 1645.2622182035066 757.7751920926694 Q 1645.2622182035066 765.7751920926694 1653.2622182035066 765.7751920926694 L 1786.1001635400298 765.7751920926694 Q 1794.1001635400298 765.7751920926694 1794.1001635400298 773.7751920926694 L 1794.1001635400298 818.9719707635176" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(1794.1001635400316, 829.1537889453357)  rotate(90) "  /> </g></g><g data-widget-id="3458764690922000174"><g width="697.94px" height="834.83px"  transform="translate(416.14, 1410.88) scale(1) rotate(0, 348.97, 417.415)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 C 0 432.65946264473587 255.1016196050732 834.8344207642431 687.76108224981 834.8344207642431" clip-path="url(#LineHeadMaskBAthL4)"/> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(697.9429004316262, 834.8344207642431)  rotate(0) "  /> <clipPath id="LineHeadMaskBAthL4">
+                <path d="M -2 -2 M -2 173.72121783747977 L 152.48708844394048 173.72121783747977 L 152.48708844394048 244.29264640890835 L -2 244.29264640890835 M -2 -2 L 3444.86 -2 L 3444.86 2539.06 L -2 2539.06" fill-rule="evenodd" clip-rule="evenodd" />
+            </clipPath><g width="154" height="40" transform="translate(-111.51291155605952, 175.72121783747977) scale(1.7142857142857142) rotate(0)"><text xml:space="preserve" x="9.391666173934937" y="14" width="135.21666765213013" textLength="135.21666765213013" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >sends credentials to,</text><text xml:space="preserve" x="0.7500005960464478" y="34" width="152.4999988079071" textLength="152.4999988079071" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >gets account data from</text></g></g></g><g data-widget-id="3458764690922000182"><g width="222.6px" height="834.83px"  transform="translate(891.48, 1410.88) scale(1) rotate(0, 111.3, 417.415)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 43.129197167803795 0 C 43.129197167803795 340.7303697110865 -128.31178959557656 834.8344207642431 212.41858011550903 834.8344207642431" clip-path="url(#LineHeadMaskT6g8kz)"/> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(222.60039829732705, 834.8344207642431)  rotate(0) "  /> <clipPath id="LineHeadMaskT6g8kz">
+                <path d="M -2 -2 M -2 181.61055458121604 L 156.7120137117699 181.61055458121604 L 156.7120137117699 217.8962688669303 L -2 217.8962688669303 M -2 -2 L 3444.86 -2 L 3444.86 2539.06 L -2 2539.06" fill-rule="evenodd" clip-rule="evenodd" />
+            </clipPath><g width="148" height="20" transform="translate(-97.00227200251578, 183.61055458121604) scale(1.7142857142857142) rotate(0)"><text xml:space="preserve" x="0.34166789054870605" y="14" width="147.3166642189026" textLength="147.3166642189026" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >gets conferences from</text></g></g></g><g data-widget-id="3458764690922000216"><g width="22.66px" height="707.98px"  transform="translate(1453.18, 1410.88) scale(1) rotate(0, 11.33, 353.99)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 C 0 279.2674558980407 22.662836557294213 418.53326448185544 22.662836557294213 697.8007203798961" clip-path="url(#LineHeadMask6tA6EW)"/> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(22.662836557294213, 707.9825385617141)  rotate(90) "  /> <clipPath id="LineHeadMask6tA6EW">
+                <path d="M -2 -2 M -2 175.21476228867934 L 115.22795065172868 175.21476228867934 L 115.22795065172868 211.50047657439362 L -2 211.50047657439362 M -2 -2 L 3444.86 -2 L 3444.86 2539.06 L -2 2539.06" fill-rule="evenodd" clip-rule="evenodd" />
+            </clipPath><g width="130" height="20" transform="translate(-107.62919220541416, 177.21476228867934) scale(1.7142857142857142) rotate(0)"><text xml:space="preserve" x="0.7250020503997803" y="14" width="128.54999589920044" textLength="128.54999589920044" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >sends purchased to</text></g></g></g><g data-widget-id="3458764690922000252"><g width="29.19px" height="707.98px"  transform="translate(1971.76, 1410.88) scale(1) rotate(0, 14.595, 353.99)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 0 0 C 0 279.3643345326036 29.18648561534792 418.4363858472925 29.18648561534792 697.8007203798961" clip-path="url(#LineHeadMaskFRty9D)"/> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(29.18648561534792, 707.9825385617141)  rotate(90) "  /> <clipPath id="LineHeadMaskFRty9D">
+                <path d="M -2 -2 M -2 188.6858312540757 L 147.011829380845 188.6858312540757 L 147.011829380845 224.97154553979 L -2 224.97154553979 M -2 -2 L 3444.86 -2 L 3444.86 2539.06 L -2 2539.06" fill-rule="evenodd" clip-rule="evenodd" />
+            </clipPath><g width="165" height="20" transform="translate(-135.84531347629783, 190.6858312540757) scale(1.7142857142857142) rotate(0)"><text xml:space="preserve" x="0.5916677713394165" y="14" width="163.81666445732117" textLength="163.81666445732117" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >sends venue bookings to</text></g></g></g><g data-widget-id="3458764690922000281"><g width="212.24px" height="834.83px"  transform="translate(2330.77, 1410.88) scale(1) rotate(0, 106.12, 417.415)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 159.5555228776484 0 C 159.5555228776484 339.2370295229757 349.41884770479373 834.8344207642431 10.181818181818016 834.8344207642431" clip-path="url(#LineHeadMaskMJ5QaE)"/> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(0, 834.8344207642431)  rotate(180) "  /> <clipPath id="LineHeadMaskMJ5QaE">
+                <path d="M -2 -2 M 83.7174484494803 152.68524836444854 L 260.5745913066232 152.68524836444854 L 260.5745913066232 223.25667693587712 L 83.7174484494803 223.25667693587712 M -2 -2 L 3444.86 -2 L 3444.86 2539.06 L -2 2539.06" fill-rule="evenodd" clip-rule="evenodd" />
+            </clipPath><g width="102" height="40" transform="translate(85.7174484494803, 154.68524836444854) scale(1.7142857142857142) rotate(0)"><text xml:space="preserve" x="0.5250004529953003" y="14" width="100.9499990940094" textLength="100.9499990940094" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >sends schedule</text><text xml:space="preserve" x="14.883334040641785" y="34" width="72.23333191871643" textLength="72.23333191871643" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >changes to</text></g></g></g><g data-widget-id="3458764690922000316"><g width="678.13px" height="834.83px"  transform="translate(2330.77, 1410.88) scale(1) rotate(0, 339.065, 417.415)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 678.1269514490778 0 C 678.1269514490778 427.66327149254903 437.84508967436705 834.8344207642431 10.181818181818016 834.8344207642431" clip-path="url(#LineHeadMaskTwqTt8)"/> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(0, 834.8344207642431)  rotate(180) "  /> <clipPath id="LineHeadMaskTwqTt8">
+                <path d="M -2 -2 M 540.0864648049767 153.4744979197285 L 782.0864648049767 153.4744979197285 L 782.0864648049767 224.04592649115705 L 540.0864648049767 224.04592649115705 M -2 -2 L 3444.86 -2 L 3444.86 2539.06 L -2 2539.06" fill-rule="evenodd" clip-rule="evenodd" />
+            </clipPath><g width="140" height="40" transform="translate(542.0864648049767, 155.4744979197285) scale(1.7142857142857142) rotate(0)"><text xml:space="preserve" x="0.7416665554046631" y="14" width="138.51666688919067" textLength="138.51666688919067" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >gets scheduled from,</text><text xml:space="preserve" x="3.0583341121673584" y="34" width="133.88333177566528" textLength="133.88333177566528" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="14" 
+				fill="#333333" direction="ltr" >sends reservation to</text></g></g></g><g data-widget-id="3458764691654001060"><g width="1817.22px" height="632.36px"  transform="translate(416.14, 478.15) scale(1) rotate(0, 908.61, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 1817.2170160827045 0 L 1817.2170160827045 413.74287391090184 Q 1817.2170160827045 421.74287391090184 1809.2170160827045 421.74287391090184 L 8 421.74287391090184 Q 0 421.74287391090184 0 429.74287391090184 L 0 622.1828816391297" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(0, 632.3646998209479)  rotate(90) "  /> </g></g><g data-widget-id="3458764691654001092"><g width="2616.02px" height="632.36px"  transform="translate(416.14, 478.15) scale(1) rotate(0, 1308.01, 316.18)"><path stroke-linecap="butt" 
+            stroke="#333333" stroke-width="2" fill="transparent"
+            d="M 2616.018838899012 0 L 2616.018838899012 492.36498782925264 Q 2616.018838899012 500.36498782925264 2608.018838899012 500.36498782925264 L 8 500.36498782925264 Q 0 500.36498782925264 0 508.36498782925264 L 0 622.1828816391288" /> <use xlink:href="#LineHeadArrow2" fill="#333333"
+             transform="translate(1.8189894035458565e-12, 632.3646998209479)  rotate(90) "  /> </g></g></svg>
