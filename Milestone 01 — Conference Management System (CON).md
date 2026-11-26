@@ -4,7 +4,7 @@ course: NSWI130 Software System Architectures
 team:
   - Viktorija Panovska
   - Irene Diego
-  - Mukhiddin
+  - Mukhiddin Khalimetov
   - Aitor Pascual
 ---
 # Description
@@ -12,6 +12,7 @@ CON is a web platform for organizing and attending conferences. Organizers creat
 
 # Features and responsabilities
 ### Core feature 1: purchasing conference tickets
+- Responsible: Mukhiddin Khalimetov
 
 > [!note] User story
 > As an attendee, I want to buy tickets for a conference online so that I can attend it and receive my tickets in my account and by email.
@@ -52,6 +53,7 @@ CON is a web platform for organizing and attending conferences. Organizers creat
 	- Send error notifications for failed payments
 
 ### Core feature 2: booking a venue
+- Responsible: Viktorija Panovska
 
 > [!note] User story
 > As an organizer, I want to be able to book a venue with certain specifications at a certain time to be able to host a conference.
@@ -90,6 +92,7 @@ CON is a web platform for organizing and attending conferences. Organizers creat
 	- Send a notification through the platform and by email to the venue owner, notifying them that their venue has been booked, with information about the dates of the booking and details about the organizer and event.
 
 ### Core feature 3: creating the event schedule
+- Responsible: Aitor Pascual
 
 > [!note] User story
 > As an organizer, I want to be able to create a schedule for events during the conference to arrange which rooms will be used.
@@ -131,6 +134,7 @@ CON is a web platform for organizing and attending conferences. Organizers creat
 	- Detect speakers and ticket holders affected by a change and notify them
 
 ### Core feature 4: reserving workshop seats
+- Responsible: Irene Diego
 
 > [!note] User story
 > As an attendee, I want to be able to reserve a seat at a workshop at the conference I'm attending which have a limited number of available seats, so I can participate in that workshop.
@@ -165,12 +169,14 @@ CON is a web platform for organizing and attending conferences. Organizers creat
 ## C4 model
 
 ### L1 – System context
+- Responsible: Viktorija Panovska
 
 The Conference System is used by three types of users: attendees, who buy tickets, reserve workshop seats and view schedules; organizers, who create conferences, book venues and set the schedules; and speakers, who view the schedules of the conferences and events they speak at. The system relies on two external systems: a payment processor, to process ticket and venue payments, and an email server, to send confirmations and alerts.
 
 
-![CON-C4-L1](c4-diagrams/CON-C4-L1.png)
+![CON-C4-L1](c4-diagrams/CON-C4-L1.svg)
 ### L2 – Containers
+- Responsible: Viktorija Panovska
 
 The system is split into three containers:
 - **User interface**: shows the user's profile and provides the interface for purchasing tickets, creating conferences and their schedules, and booking venues. It forwards the user's requests to the backend.
@@ -182,9 +188,10 @@ We chose a classic three-tier architecture because it keeps presentation, busine
 The user interface can change without touching the business rules, all the rules and security checks are enforced in one place (the backend), and the browser never accesses the database directly. It is also simple to develop and deploy for a small team, and each container can be deployed and scaled on its own. 
 
 
-![CON-C4-L2](c4-diagrams/CON-C4-L2.png)
+![CON-C4-L2](c4-diagrams/CON-C4-L2.svg)
 ### L3 – Components
 #### User interface
+- Responsible: Irene Pascual
 The user interface is split into six components, one for each main interaction of the users with the system:
 - **Sign in & profile**: lets users log in and shows their tickets and reservations.
 - **Conference catalog**: lists conferences and their ticket types.
@@ -199,8 +206,9 @@ The components do not depend on each other; each one only communicates with the 
 This way a change or an error in one screen does not affect the others, and each component can be developed and tested separately. The drawback is that some data is requested from the backend more than once (for example, the conference details are loaded both in the catalog and in the schedule viewer).
 
 
-![CON-C4-L3-UI](c4-diagrams/CON-C4-L3-UI.png)
+![CON-C4-L3-UI](c4-diagrams/CON-C4-L3-UI.svg)
 #### Backend
+- Responsible: Aitor Pascual
 The backend is split into six components:
 - **Account component**: registers and authenticates users and stores their tickets and seat reservations.
 - **Conference component**: manages conferences and venues, validates venue bookings and defines the ticket types.
@@ -215,41 +223,48 @@ The backend is split into six components:
 - **One-way dependencies:** the business components depend on the shared ones (Ticketing uses Conference for the ticket types and Account to store the tickets; Schedule uses Conference for the booked rooms and Account to store the reservations; all of them use Payment and Notification), and there are no circular dependencies.
 
 
-![CON-C4-L3-Backend](c4-diagrams/CON-C4-L3-Backend.png)
+![CON-C4-L3-Backend](c4-diagrams/CON-C4-L3-Backend.svg)
 ### Dynamic diagrams
 #### Core feature 1: purchasing conference tickets
+- Responsible: Mukhiddin Khalimetov
 The attendee logs in through the user interface, which sends the credentials to the Account component. The attendee browses the conference catalog, adds tickets to the basket and confirms the purchase. The Ticketing component processes the payment through the Payment component, generates the QR tickets, stores them in the attendee's account and asks the Notification component to send them by email.
 
 
-![CON-DynamicDiagram-CF1](c4-diagrams/CON-DynamicDiagram-CF1.png)
+![CON-DynamicDiagram-CF1](c4-diagrams/CON-DynamicDiagram-CF1.svg)
 #### Core feature 2: booking a venue
+- Responsible: Viktorija Panovska
 The organizer logs in through the user interface, which sends the credentials to the Account component. The Conference component validates that the organizer owns the conference and loads the available venues and their details from the database. Once the booking details are entered, the Payment component processes the payment through the payment processor and the Notification component emails the booking confirmation to the organizer and the booking alert to the venue owner.
 
 
-![CON-DynamicDiagram-CF2](c4-diagrams/CON-DynamicDiagram-CF2.png)
+![CON-DynamicDiagram-CF2](c4-diagrams/CON-DynamicDiagram-CF2.svg)
 #### Core feature 3: creating the event schedule
+- Responsible: Aitor Pascual
 The organizer opens the schedule editor and places events in the timetable grid. The Schedule component gets the booked rooms and dates from the Conference component, checks conflicts and saves the draft events in the database. When the organizer publishes the schedule, the Schedule component saves it and asks the Notification component to email the speakers.
 
 
-![CON-DynamicDiagram-CF3](c4-diagrams/CON-DynamicDiagram-CF3.png)
+![CON-DynamicDiagram-CF3](c4-diagrams/CON-DynamicDiagram-CF3.svg)
 #### Core feature 4: reserving workshop seats
+- Responsible: Irene Diego
 The attendee sends a seat reservation request through the user interface. The Schedule component checks the ticket and conflicts with the Account component, reserves the seat in the database and asks the Notification component to send the confirmation email.
 
 
-![CON-DynamicDiagram-CF4](c4-diagrams/CON-DynamicDiagram-CF4.png)
+![CON-DynamicDiagram-CF4](c4-diagrams/CON-DynamicDiagram-CF4.svg)
 ### Deployment diagrams
 
 #### Development
+- Responsible: Irene Diego
 The system runs on each developer's laptop with Docker Desktop, in three containers: user interface, backend and database. The user interface runs as a development server with hot reload. Payments go to the payment processor in sandbox mode and emails go to a test email server.
 
 
-![CON-Deployment-Development](c4-diagrams/CON-Deployment-Development.png)
+![CON-Deployment-Development](c4-diagrams/CON-Deployment-Development.svg)
 #### Production
+- Responsible: Mukhiddin Khalimetov
 The system runs on a production server (Ubuntu Server 24.04 with Docker Engine), in the same three containers. The web browser only communicates with the frontend container (Caddy), which serves the built web pages and forwards the user's requests to the backend. The backend reads from and writes to the PostgreSQL database and calls the real payment processor and email server.
 
 
-![CON-Deployment-Production](c4-diagrams/CON-Deployment-Production.png)
-## Assignment of responsibilities to containers and components
+![CON-Deployment-Production](c4-diagrams/CON-Deployment-Production.svg)
+## Assignment of responsibilities to containers
+- Responsible: Aitor Pascual
 
 ### User interface [container]
 
@@ -330,3 +345,9 @@ The system runs on a production server (Ubuntu Server 24.04 with Docker Engine),
 - Store accounts, tickets and seat reservations
 - Store conferences, venues and ticket types
 - Store events and schedules
+
+
+## Assignment of responsibilities to components
+- Responsible: Viktorija Panovska
+
+![CON-Responsibilities](c4-diagrams/CON-Responsibilities.svg)
